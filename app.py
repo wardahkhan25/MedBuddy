@@ -180,6 +180,17 @@ def init_state() -> None:
 
 def render_styles() -> None:
     st.markdown("""
+    /* Make explanations and body text darker */
+.stApp [data-testid="stMarkdownContainer"] p,
+.stApp [data-testid="stMarkdownContainer"] li,
+.stApp [data-testid="stChatMessage"] p {
+    color: #263746 !important;
+}
+
+/* Improve readability of captions */
+.stApp [data-testid="stCaptionContainer"] {
+    color: #465967 !important;
+}
     <style>
       @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
       :root { --navy:#16324f; --blue:#3478a8; --teal:#168b82; --pale:#eef7fb; --ink:#263746; }
